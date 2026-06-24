@@ -86,7 +86,7 @@ def _git_repo_root(path: str) -> str | None:
     )
     if result.returncode == 0:
         return result.stdout.strip()
-    return None
+    return None;
 
 
 def _scan_repos(directory: str) -> list[dict]:
